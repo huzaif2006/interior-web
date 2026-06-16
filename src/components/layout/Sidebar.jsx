@@ -23,7 +23,7 @@ export default function MobileNavbar() {
       {/* 1. Hamburger Menu Button (Jo hamesha screen par dikhega) */}
       <button 
         onClick={() => setIsOpen(true)} 
-        className="text-3xl text-black p-4 fixed top-2 right-2 z-40 bg-white rounded-full shadow-md cursor-pointer"
+        className="text-2xl text-black p-3   z-40 bg-white rounded-full shadow-md cursor-pointer"
       >
         <HiOutlineMenuAlt3 />
       </button>
@@ -59,7 +59,7 @@ export default function MobileNavbar() {
               <a 
                 href={link.href}
                 onClick={() => setIsOpen(false)} // Link click hone par menu band hojaye
-                className="block w-full text-[18px] font-semibold text-[#1b1a1a] py-3 px-4 rounded-xl hover:bg-[#6d1616]/5 active:bg-[#6d1616]/10 transition-colors duration-200"
+                className="block w-full text-[16px] font-semibold text-[#1b1a1a] py-3 px-4 rounded-xl hover:bg-[#6d1616]/5 active:bg-[#6d1616]/10 transition-colors duration-200"
               >
                 {link.name}
               </a>
@@ -69,9 +69,9 @@ export default function MobileNavbar() {
 
        
             <ul className='flex gap-4 p-[16px] mt-5'>
-                <li><a className='text-3xl text-black' href=""><FaFacebook /></a></li>
-                <li><a className='text-3xl text-black' href=""><FaInstagram /></a></li>
-                <li><a className='text-3xl text-black' href=""><FaLinkedin /></a></li>
+                <li><a className='text-2xl text-black' href=""><FaFacebook /></a></li>
+                <li><a className='text-2xl text-black' href=""><FaInstagram /></a></li>
+                <li><a className='text-2xl text-black' href=""><FaLinkedin /></a></li>
             </ul>
        
 

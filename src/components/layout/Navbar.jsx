@@ -53,11 +53,11 @@ const Navbar = () => {
             </a>
           </li>
         </ul>
+      {/* mobile navigation */}
+      <MobileNavbar />
       </nav>
 
-      {/* mobile navigation */}
 
-      <MobileNavbar />
     </motion.header>
   );
 };
