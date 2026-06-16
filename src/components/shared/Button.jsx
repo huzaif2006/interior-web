@@ -8,7 +8,7 @@ export default function FluidDiagonalButton({ text = "Explore Gallery" }) {
       whileTap={{ scale: 0.96 }} // Mobile par touch karne par thoda zyada scale down hoga taake touch feedback mile
       className={`
         relative overflow-hidden group
-        border-2 border-white text-white cursor-pointer
+        border-2 border-white text-black cursor-pointer bg-white sm:bg-transparent  sm:text-white
         
         /* --- MOBILE FIRST PADDINGS & CORNERS --- */
         /* Choti screens par padding thodi kam aur font chota hoga */
