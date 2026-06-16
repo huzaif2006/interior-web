@@ -1,5 +1,8 @@
 "use client";
-import { motion } from "framer-motion";
+
+import { FaFacebook } from "react-icons/fa";
+import { FaInstagram } from "react-icons/fa";
+import { FaLinkedin } from "react-icons/fa";
 
 const Footer = () => {
   return (
@@ -46,19 +49,19 @@ const Footer = () => {
             <span className="text-[11px] font-medium tracking-[0.25em] text-[#b8956c] uppercase">
               CONNECT
             </span>
-            <ul className="flex flex-col gap-y-3 text-[13px] font-medium tracking-wider text-neutral-300">
+            <ul className="flex  gap-5 text-[13px] font-medium tracking-wider text-neutral-300">
               <li>
-                <a href="#" className="hover:text-white transition-colors duration-300 block">INSTAGRAM</a>
+                <a href="#" className="hover:text-white text-xl transition-colors duration-300 block"><FaFacebook/></a>
               </li>
               <li>
-                <a href="#" className="hover:text-white transition-colors duration-300 block">PINTEREST</a>
+                <a href="#" className="hover:text-white  text-xl transition-colors duration-300 block"><FaLinkedin/></a>
               </li>
               <li>
-                <a href="#" className="hover:text-white transition-colors duration-300 block">WHATSAPP</a>
+                <a href="#" className="hover:text-white text-xl transition-colors duration-300 block"><FaInstagram/></a>
               </li>
-              <li>
+              {/* <li>
                 <a href="#" className="hover:text-white transition-colors duration-300 block">LINKEDIN</a>
-              </li>
+              </li> */}
             </ul>
           </div>
 
@@ -69,14 +72,11 @@ const Footer = () => {
           
           {/* Copyright text */}
           <div className="text-center sm:text-left uppercase">
-            © 2026 STUDIO INTERIOR DESIGN. ALL RIGHTS RESERVED.
+            © {new Date().getFullYear()} Mono studio. ALL RIGHTS RESERVED.
           </div>
 
-          {/* Privacy & Terms links */}
-          <div className="flex gap-x-6 uppercase">
-            <a href="#" className="hover:text-neutral-400 transition-colors duration-300">PRIVACY POLICY</a>
-            <a href="#" className="hover:text-neutral-400 transition-colors duration-300">TERMS OF SERVICE</a>
-          </div>
+         
+          
 
         </div>
 

@@ -29,7 +29,7 @@ const Navbar = () => {
 
   return (
     <motion.header
-      /* 🚀 Yahan dynamic position lagayi hai: Home par 'fixed' aur baqi sab par 'sticky' */
+      /*  Yahan dynamic position lagayi hai: Home par 'fixed' aur baqi sab par 'sticky' */
       className={`${isHomePage ? "fixed" : "sticky"} top-0 left-0 z-40 w-full`}
       initial={{ opacity: 0, y: -20 }}
       animate={{ 
