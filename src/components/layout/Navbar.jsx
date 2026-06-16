@@ -14,7 +14,7 @@ const Navbar = () => {
     if (!isHomePage) return;
 
     const handleScroll = () => {
-      if (window.scrollY > 300) {
+      if (window.scrollY > 100) {
         setIsScrolled(true);
       } else {
         setIsScrolled(false);
