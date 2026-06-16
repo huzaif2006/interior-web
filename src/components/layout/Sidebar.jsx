@@ -69,9 +69,9 @@ export default function MobileNavbar() {
 
        
             <ul className='flex gap-4 p-[16px] mt-5'>
-                <li><a className='text-2xl text-black' href=""><FaFacebook /></a></li>
-                <li><a className='text-2xl text-black' href=""><FaInstagram /></a></li>
-                <li><a className='text-2xl text-black' href=""><FaLinkedin /></a></li>
+                <li><a className='text-3xl text-black' target='_blank' href="http://facebook.com/Kulsoomdesignstudio?rdid=YRirIjUhtPKetlUV&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1BWAThJBzd%2F#"><FaFacebook /></a></li>
+                <li><a className='text-3xl text-black' target='_blank' href="https://www.instagram.com/mono.space.studio?utm_source=qr&igsh=MXM4MDk0bGN2d3I3MQ%3D%3D"><FaInstagram /></a></li>
+                <li><a className='text-3xl text-black' target='_blank' href="https://www.linkedin.com/company/mono-space-studio/about/"><FaLinkedin /></a></li>
             </ul>
        
 
