@@ -12,7 +12,7 @@ import QuoteSection from '@/components/widgets/Quote'
 
 const page = () => {
   return (
-    <div>
+    <section>
     
       <Hero/>
       <QuoteSection/>
@@ -27,7 +27,7 @@ const page = () => {
       
      
       
-      </div>
+      </section>
   )
 }
 

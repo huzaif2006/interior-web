@@ -4,18 +4,19 @@ import { HiOutlineXMark } from "react-icons/hi2";
 import { FaFacebook } from "react-icons/fa";
 import { FaInstagram } from "react-icons/fa";
 import { FaLinkedin } from "react-icons/fa";
+import Link from 'next/link';
 
-export default function MobileNavbar() {
+export default function MobileNavbar({isScrolled}) {
   const [isOpen, setIsOpen] = useState(false);
 
   // Links ka data taake code saaf suthra rahe
   const navLinks = [
-    { name: 'ABOUT US', href: '#about' },
-    { name: 'PROJECTS', href: '#projects' },
-    { name: 'STAGES OF WORK', href: '#stages' },
-    { name: 'SERVICES', href: '#services' },
-    { name: 'BLOG', href: '#blog' },
-    { name: 'CONTACT US', href: '#contact' },
+    { name: 'ABOUT US', href: '/about' },
+    { name: 'PROJECTS', href: '/projects' },
+    { name: 'STAGES OF WORK', href: '/stages' },
+    { name: 'SERVICES', href: '/services' },
+    { name: 'BLOG', href: '/blog' },
+    { name: 'CONTACT US', href: '/contact' },
   ];
 
   return (
@@ -23,9 +24,9 @@ export default function MobileNavbar() {
       {/* 1. Hamburger Menu Button (Jo hamesha screen par dikhega) */}
       <button 
         onClick={() => setIsOpen(true)} 
-        className="text-2xl text-black p-3   z-40 bg-white rounded-full shadow-md cursor-pointer"
+        className={`text-2xl  p-3   z-40  rounded-full shadow-lg cursor-pointer ${isScrolled ? "bg-black/90 text-white": "bg-white text-black"}`}
       >
-        <HiOutlineMenuAlt3 />
+        <HiOutlineMenuAlt3  strokeWidth={2.5}/>
       </button>
 
       {/* 2. Black Overlay Background (Peeche ka dhoondla hissa) */}
@@ -56,22 +57,22 @@ export default function MobileNavbar() {
         <ul className="flex flex-col gap-2">
           {navLinks.map((link, index) => (
             <li key={index} className="w-full">
-              <a 
+              <Link
                 href={link.href}
                 onClick={() => setIsOpen(false)} // Link click hone par menu band hojaye
                 className="block w-full text-[16px] font-semibold text-[#1b1a1a] py-3 px-4 rounded-xl hover:bg-[#6d1616]/5 active:bg-[#6d1616]/10 transition-colors duration-200"
               >
                 {link.name}
-              </a>
+              </Link>
             </li>
           ))}
         </ul>
 
        
             <ul className='flex gap-4 p-[16px] mt-5'>
-                <li><a className='text-3xl text-black' target='_blank' href="http://facebook.com/Kulsoomdesignstudio?rdid=YRirIjUhtPKetlUV&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1BWAThJBzd%2F#"><FaFacebook /></a></li>
-                <li><a className='text-3xl text-black' target='_blank' href="https://www.instagram.com/mono.space.studio?utm_source=qr&igsh=MXM4MDk0bGN2d3I3MQ%3D%3D"><FaInstagram /></a></li>
-                <li><a className='text-3xl text-black' target='_blank' href="https://www.linkedin.com/company/mono-space-studio/about/"><FaLinkedin /></a></li>
+                <li><a className='text-3xl text-blue-500' target='_blank' href="http://facebook.com/Kulsoomdesignstudio?rdid=YRirIjUhtPKetlUV&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1BWAThJBzd%2F#"><FaFacebook /></a></li>
+                <li><a className='text-3xl text-pink-600' target='_blank' href="https://www.instagram.com/mono.space.studio?utm_source=qr&igsh=MXM4MDk0bGN2d3I3MQ%3D%3D"><FaInstagram /></a></li>
+                <li><a className='text-3xl text-blue-600' target='_blank' href="https://www.linkedin.com/company/mono-space-studio/about/"><FaLinkedin /></a></li>
             </ul>
        
 
