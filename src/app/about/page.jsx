@@ -1,5 +1,8 @@
 "use client"
 
+import AboutGallery from "@/components/widgets/about/Aboutgallery"
+import FounderSection from "@/components/widgets/about/Founderintro"
+import PhilosophySection from "@/components/widgets/about/Philosophys"
 import { motion } from "framer-motion"
 
 const AboutPage = () => {
@@ -41,7 +44,7 @@ const AboutPage = () => {
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ duration: 1.2, ease: "easeInOut" }}
-            className="text-white text-5xl md:text-6xl font-poppin font-bold tracking-wide"
+            className="text-white text-5xl md:text-6xl font-poppin uppercase font-bold tracking-wide"
           >
             Our Story
           </motion.h1>
@@ -66,6 +69,12 @@ const AboutPage = () => {
 
         </div>
       </section>
+
+      {/* other section */}
+      <FounderSection/>
+      <PhilosophySection/>
+      <AboutGallery/>
+
     </main>
   )
 }

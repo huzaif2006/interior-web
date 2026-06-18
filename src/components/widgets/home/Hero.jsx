@@ -1,6 +1,6 @@
 "use client";
 import { motion } from "framer-motion";
-import FluidDiagonalButton from "../shared/Button";
+import FluidDiagonalButton from "../../shared/Button";
 import Link from "next/link";
 
 // 1. Abba (Parent) Variant: Jo saare bache (h1, p, button) ko control karega

@@ -1,7 +1,7 @@
 "use client";
 import { motion } from "framer-motion";
 import Image from "next/image"; // Next.js ki optimized image component
-import FluidDiagonalButton from "../shared/Button";
+import FluidDiagonalButton from "@/components/shared/Button";
 
 // 1. Parent Variant
 const containerVariants = {

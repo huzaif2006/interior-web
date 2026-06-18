@@ -2,12 +2,12 @@
 import Footer from '@/components/layout/Footer'
 import Navbar from '@/components/layout/Navbar'
 import BorderButton from '@/components/shared/Button'
-import CallToAction from '@/components/widgets/Calltoaction'
-import Expertise from '@/components/widgets/Expertise'
-import Gallery from '@/components/widgets/Gallery'
-import Hero from '@/components/widgets/Hero'
-import ProjectCarousel from '@/components/widgets/ProjectCarousel'
-import QuoteSection from '@/components/widgets/Quote'
+import CallToAction from '@/components/widgets/home/Calltoaction'
+import Expertise from '@/components/widgets/home/Expertise'
+import Gallery from '@/components/widgets/home/Gallery'
+import Hero from '@/components/widgets/home/Hero'
+import ProjectCarousel from '@/components/widgets/home/ProjectCarousel'
+import QuoteSection from '@/components/widgets/home/Quote'
 
 
 const page = () => {

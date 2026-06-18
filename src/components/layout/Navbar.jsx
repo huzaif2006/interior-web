@@ -31,7 +31,7 @@ const Navbar = () => {
   return (
     <motion.header
       /*  Yahan dynamic position lagayi hai: Home par 'fixed' aur baqi sab par 'sticky' */
-      className={`${isHomePage ? "fixed" : "sticky"} top-0 left-0 z-40 w-full`}
+      className={`${isHomePage ? "fixed" : "sticky"} top-0 left-0 z-40 w-full `}
       initial={{ opacity: 0, y: -20 }}
       animate={{ 
         opacity: 1, 
@@ -41,7 +41,7 @@ const Navbar = () => {
       }}
       transition={{ duration: 0.4, ease: "easeInOut" }}
     >
-      <nav className="w-full flex justify-between items-center px-[5%] py-4">
+      <nav className="w-full flex justify-between items-center px-[5%] py-4 ">
         
         {/* ======== navlinks left ===== */}
         <ul className={`hidden md:flex gap-11 transition-colors duration-300 ${shouldBeWhite ? "text-neutral-800" : "text-white"}`}>
@@ -68,7 +68,7 @@ const Navbar = () => {
             src="/logo1.webp" 
             alt="Logo" 
             width={60} 
-            className={`transition-all duration-300 ${shouldBeWhite ? "brightness-0" : ""} `} 
+            className={`transition-all duration-300  ${shouldBeWhite ? "brightness-0" : ""} `} 
           />
         </Link>
 
