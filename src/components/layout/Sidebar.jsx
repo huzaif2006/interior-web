@@ -4,6 +4,7 @@ import { HiOutlineXMark } from "react-icons/hi2";
 import { FaFacebook } from "react-icons/fa";
 import { FaInstagram } from "react-icons/fa";
 import { FaLinkedin } from "react-icons/fa";
+import { FaWhatsapp } from "react-icons/fa";
 import Link from 'next/link';
 
 export default function MobileNavbar({isScrolled}) {
@@ -69,10 +70,11 @@ export default function MobileNavbar({isScrolled}) {
         </ul>
 
        
-            <ul className='flex gap-4 p-[16px] mt-5'>
+            <ul className='flex gap-6 p-[16px] mt-5'>
                 <li><a className='text-3xl text-blue-500' target='_blank' href="http://facebook.com/Kulsoomdesignstudio?rdid=YRirIjUhtPKetlUV&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1BWAThJBzd%2F#"><FaFacebook /></a></li>
                 <li><a className='text-3xl text-pink-600' target='_blank' href="https://www.instagram.com/mono.space.studio?utm_source=qr&igsh=MXM4MDk0bGN2d3I3MQ%3D%3D"><FaInstagram /></a></li>
                 <li><a className='text-3xl text-blue-600' target='_blank' href="https://www.linkedin.com/company/mono-space-studio/about/"><FaLinkedin /></a></li>
+                <li><a className='text-3xl text-green-600' target='_blank' href="https://wa.me/message/63WQHUOLU6UUO1"><FaWhatsapp /></a></li>
             </ul>
        
 
