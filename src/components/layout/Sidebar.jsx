@@ -12,6 +12,7 @@ export default function MobileNavbar({isScrolled}) {
 
   // Links ka data taake code saaf suthra rahe
   const navLinks = [
+    { name: 'HOME', href: '/' },
     { name: 'ABOUT US', href: '/about' },
     { name: 'PROJECTS', href: '/projects' },
     { name: 'STAGES OF WORK', href: '/stages' },
