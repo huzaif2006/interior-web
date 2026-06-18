@@ -60,7 +60,7 @@ export default function ProjectCarousel() {
         <div className="sm:flex justify-between items-end  border-gray-300 mb-15">
           <div>
             <span className="font-poppins text-xs font-semibold tracking-widest text-neutral-400  uppercase">Our Portfolio</span>
-            <h2 className="font-heading text-3xl md:text-5xl font-semibold text-slate-900 mt-2">Featured Projects</h2>
+            <h2 className="font-Poppins text-3xl md:text-5xl font-bold text-slate-900 mt-2">Featured Projects</h2>
           </div>
           
           {/* Working Navigation Arrows */}
@@ -103,7 +103,7 @@ export default function ProjectCarousel() {
 
               {/* Project Details */}
               <div className="mt-4">
-                <h3 className="font-poppin text-xl font-semibold text-slate-900 group-hover:text-amber-700 transition-colors">
+                <h3 className="font-poppin text-xl font-semibold text-slate-900  transition-colors">
                   {project.title}
                 </h3>
                 <p className="font-poppins text-xs md:text-sm text-slate-500 mt-1">

@@ -32,9 +32,12 @@ const Gallery = () => {
           initial="hidden"
           whileInView="visible"
           viewport={{ once: true, margin: "-100px" }}
-          className="text-left border-b  border-neutral-800/20 pb-8"
+          className="text-left  pb-2"
         >
-          <h2 className="text-3xl md:text-5xl font-serif font-light text-[#1c2d42] tracking-wide">
+           <span className="text-[11px] uppercase tracking-[0.3em] text-neutral-400  font-semibold block mb-2">
+             Inspirations
+          </span>
+          <h2 className="text-3xl md:text-5xl font-poppins font-bold text-[#1c2d42] capitalize tracking-wide">
             Gallery
           </h2>
         </motion.div>

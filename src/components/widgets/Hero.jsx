@@ -1,6 +1,7 @@
 "use client";
 import { motion } from "framer-motion";
 import FluidDiagonalButton from "../shared/Button";
+import Link from "next/link";
 
 // 1. Abba (Parent) Variant: Jo saare bache (h1, p, button) ko control karega
 const containerVariants = {
@@ -15,10 +16,10 @@ const containerVariants = {
 
 // 2. Bachon (Text elements) Ka Variant
 const itemVariants = {
-  hidden: { opacity: 0, y: 30 }, // Shuru mein transparent aur thoda niche
+  hidden: { opacity: 0, x: -50 }, // Shuru mein transparent aur thoda niche
   visible: { 
     opacity: 1, 
-    y: 0, 
+    x: 0, 
     transition: { duration: 0.8, ease: "easeOut" } // Smooth entrance
   },
 };
@@ -48,8 +49,9 @@ const Hero = () => {
 
         {/* Button (Bacha 3 + Hover/Tap effects) */}
         <motion.div variants={itemVariants} className="flex gap-6 ">
-          <FluidDiagonalButton text="See projects"/>
-          <FluidDiagonalButton text="Contact us"/>
+          <Link href="/projects"><FluidDiagonalButton text="See projects"/></Link>
+          <Link href="/contact"><FluidDiagonalButton text="Contact us"/></Link>
+          
          
         </motion.div>
 

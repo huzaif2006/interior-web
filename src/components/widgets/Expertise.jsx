@@ -57,7 +57,7 @@ const Expertise = () => {
   ];
 
   return (
-    <section className="w-full bg-[#f2ebd9]/20 py-24 px-[8%] md:px-[10%] flex justify-center items-center select-none">
+    <section className="w-full bg-[#516b14]/20 py-24 px-[8%] md:px-[10%] flex justify-center items-center select-none">
       <div className="max-w-7xl w-full flex flex-col gap-y-12">
 
         {/* ======== Header Section (Title + Subtitle) ======== */}
@@ -66,12 +66,12 @@ const Expertise = () => {
           initial="hidden"
           whileInView="visible"
           viewport={{ once: true, margin: "-100px" }}
-          className="w-full border-b border-neutral-800/20 pb-8 text-left"
+          className="w-full   text-left"
         >
-          <span className="text-[11px] uppercase tracking-[0.3em] text-neutral-400 font-semibold block mb-2">
+          <span className="text-[11px] uppercase tracking-[0.3em] text-neutral-400  font-semibold block mb-2">
             OUR EXPERTISE
           </span>
-          <h2 className="text-3xl md:text-5xl font-serif font-light text-neutral-800 tracking-wide">
+          <h2 className="text-3xl md:text-5xl  font-poppins font-bold text-neutral-800/ tracking-wide">
             Tailored Solutions
           </h2>
         </motion.div>

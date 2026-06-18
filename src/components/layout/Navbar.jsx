@@ -3,10 +3,11 @@ import { useState, useEffect } from "react";
 import { motion } from "framer-motion";
 import { usePathname } from "next/navigation";
 import MobileNavbar from "./Sidebar";
+import Link from "next/link";
 
 const Navbar = () => {
   const pathname = usePathname();
-  const isHomePage = pathname === "/";
+  const isHomePage = pathname === "/" || pathname === "/about";
 
   const [isScrolled, setIsScrolled] = useState(false);
 
@@ -45,48 +46,48 @@ const Navbar = () => {
         {/* ======== navlinks left ===== */}
         <ul className={`hidden md:flex gap-11 transition-colors duration-300 ${shouldBeWhite ? "text-neutral-800" : "text-white"}`}>
           <li>
-            <a href="/about" className="text-[15px] font-medium ">
+            <Link href="/about" className="text-[15px] font-medium ">
               ABOUT US
-            </a>
+            </Link>
           </li>
           <li>
-            <a href="/projects" className="text-[15px] font-medium ">
+            <Link href="/projects" className="text-[15px] font-medium ">
               PROJECTS
-            </a>
+            </Link>
           </li>
           <li>
-            <a href="/stages" className="text-[15px] font-medium ">
+            <Link href="/stages" className="text-[15px] font-medium ">
               STAGES OF WORK
-            </a>
+            </Link>
           </li>
         </ul>
 
         {/*========== logo======= */}
-        <a href="/" className=" text-3xl md:text-4xl font-bold">
+        <Link href="/" className=" text-3xl md:text-4xl font-bold">
           <img 
             src="/logo1.webp" 
             alt="Logo" 
             width={60} 
             className={`transition-all duration-300 ${shouldBeWhite ? "brightness-0" : ""} `} 
           />
-        </a>
+        </Link>
 
         {/*======== navlinks right========== */}
         <ul className={`hidden md:flex gap-12 transition-colors duration-300 ${shouldBeWhite ? "text-neutral-800" : "text-white"}`}>
           <li>
-            <a href="/services" className="text-[15px] font-medium hover:opacity-80">
+            <Link href="/services" className="text-[15px] font-medium hover:opacity-80">
               SERVICES
-            </a>
+            </Link>
           </li>
           <li>
-            <a href="/blog" className="text-[15px] font-medium ">
+            <Link href="/blog" className="text-[15px] font-medium ">
               BLOG
-            </a>
+            </Link>
           </li>
           <li>
-            <a href="/contact" className="text-[15px] font-medium ">
+            <Link href="/contact" className="text-[15px] font-medium ">
               CONTACT US
-            </a>
+            </Link>
           </li>
         </ul>
 
