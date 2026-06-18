@@ -38,7 +38,7 @@ const AboutGallery = () => {
     visible: { 
       opacity: 1, 
       y: 0, 
-      transition: { duration: 0.8, ease: "easeOut" } 
+      transition: { duration: 0.5, ease: "easeOut" } 
     }
   }
 
@@ -54,7 +54,7 @@ const AboutGallery = () => {
           initial="hidden"
           whileInView="visible"
           viewport={{ once: true, margin: "-50px" }}
-          className="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 lg:gap-5"
+          className="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4 lg:gap-5"
         >
           {galleryImages.map((img, index) => {
             // Index 1 aur 3 waale cards (right side columns) hamesha niche push honge
@@ -66,7 +66,7 @@ const AboutGallery = () => {
                 variants={imageVariants}
                 // 🚀 FIX: 'mt-10 sm:mt-16 lg:mt-13' se mobile par bhi upar-neeche layout tight aur perfect dikhega
                 className={`w-full relative overflow-hidden bg-neutral-100 aspect-[3/4] transition-transform duration-500
-                  ${isEvenColumn ? "mt-8 sm:mt-14 lg:mt-13" : "mt-0"}`}
+                  ${isEvenColumn ? "mt-6 sm:mt-14 lg:mt-13" : "mt-0"}`}
               >
                 <Image 
                   src={img.src} 
