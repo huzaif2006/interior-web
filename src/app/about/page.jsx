@@ -41,9 +41,9 @@ const AboutPage = () => {
           
           {/* Main Heading: Normal smooth fade (No X, No Y) */}
           <motion.h1 
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            transition={{ duration: 1.2, ease: "easeInOut" }}
+            initial={{ y : 50 , opacity: 0 }}
+            animate={{y : 0,  opacity: 1 }}
+            transition={{ duration: 0.8, ease: "easeInOut" }}
             className="text-white text-5xl md:text-6xl font-poppin uppercase font-bold tracking-wide"
           >
             Our Story
