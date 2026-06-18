@@ -16,7 +16,7 @@ const containerVariants = {
 
 // 2. Bachon (Text elements) Ka Variant
 const itemVariants = {
-  hidden: { opacity: 0, y: -50 }, // Shuru mein transparent aur thoda niche
+  hidden: { opacity: 0, y: 50 }, // Shuru mein transparent aur thoda niche
   visible: { 
     opacity: 1, 
     y: 0, 
