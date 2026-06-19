@@ -43,12 +43,8 @@ const AboutGallery = () => {
   }
 
   return (
-    // pb-36 aur md:pb-44 kiya taake mobile aur desktop dono par niche wale cards ke liye poori jagah bache
     <section className="w-full pt-16 pb-25 md:pt-26 md:pb-26 bg-[#faf9f6] px-4 sm:px-8 md:px-16 lg:px-24 overflow-hidden">
       <div className="max-w-7xl mx-auto">
-        
-        {/* 🚀 FIX: Default grid-cols-2 rakha hai taake mobile screen par bhi seedha 2 columns banein aur grid break na ho 
-        */}
         <motion.div 
           variants={containerVariants}
           initial="hidden"
@@ -57,14 +53,12 @@ const AboutGallery = () => {
           className="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4 lg:gap-5"
         >
           {galleryImages.map((img, index) => {
-            // Index 1 aur 3 waale cards (right side columns) hamesha niche push honge
             const isEvenColumn = index % 2 === 1;
 
             return (
               <motion.div 
                 key={index}
                 variants={imageVariants}
-                // 🚀 FIX: 'mt-10 sm:mt-16 lg:mt-13' se mobile par bhi upar-neeche layout tight aur perfect dikhega
                 className={`w-full relative overflow-hidden bg-neutral-100 aspect-[3/4] transition-transform duration-500
                   ${isEvenColumn ? "mt-6 sm:mt-14 lg:mt-13" : "mt-0"}`}
               >

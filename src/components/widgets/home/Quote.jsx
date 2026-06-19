@@ -2,7 +2,6 @@
 import { motion } from "framer-motion";
 
 const QuoteSection = () => {
-  // 1. Line drawing variant (Upar se niche line banegi)
   const lineVariants = {
     hidden: { height: 0 },
     visible: { 
@@ -11,13 +10,12 @@ const QuoteSection = () => {
     }
   };
 
-  // 2. Text reveal variant (Halka sa right side par push hoga aur fade-in hoga)
   const textVariants = {
     hidden: { opacity: 0, x: 20 },
     visible: { 
       opacity: 1, 
       x: 0, 
-      transition: { duration: 1, ease: "easeOut", delay: 0.4 } // Line banne ke thodi der baad chalega
+      transition: { duration: 1, ease: "easeOut", delay: 0.4 }
     }
   };
 
@@ -45,7 +43,7 @@ const QuoteSection = () => {
           className="flex items-center"
         >
           <p className="text-xl sm:text-2xl md:text-3xl font-ligt   text-neutral-800 italic tracking-wide leading-relaxed">
-            "We believe your home should be your most honest self-expression."
+            &ldquo;We believe your home should be your most honest self-expression.&rdquo;
           </p>
         </motion.div>
 

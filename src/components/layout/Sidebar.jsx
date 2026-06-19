@@ -10,7 +10,6 @@ import Link from 'next/link';
 export default function MobileNavbar({isScrolled}) {
   const [isOpen, setIsOpen] = useState(false);
 
-  // Links ka data taake code saaf suthra rahe
   const navLinks = [
     { name: 'HOME', href: '/' },
     { name: 'ABOUT US', href: '/about' },
@@ -23,7 +22,6 @@ export default function MobileNavbar({isScrolled}) {
 
   return (
     <div className="md:hidden">
-      {/* 1. Hamburger Menu Button (Jo hamesha screen par dikhega) */}
       <button 
         onClick={() => setIsOpen(true)} 
         className={`text-2xl  p-3   z-40  rounded-full shadow-lg cursor-pointer ${isScrolled ? "bg-black/90 text-white": "bg-white text-black"}`}
@@ -31,7 +29,6 @@ export default function MobileNavbar({isScrolled}) {
         <HiOutlineMenuAlt3  strokeWidth={2.5}/>
       </button>
 
-      {/* 2. Black Overlay Background (Peeche ka dhoondla hissa) */}
       {isOpen && (
         <div 
           onClick={() => setIsOpen(false)} 
@@ -39,7 +36,6 @@ export default function MobileNavbar({isScrolled}) {
         />
       )}
 
-      {/* 3. Actual Sidebar Container */}
       <section className={`fixed top-0 right-0 h-screen w-[80vw] sm:w-[60vw] bg-white z-50 p-8 shadow-2xl rounded-tl-3xl rounded-bl-3xl transition-transform duration-300 ease-in-out ${
         isOpen ? 'translate-x-0' : 'translate-x-full'
       }`}>
@@ -61,7 +57,7 @@ export default function MobileNavbar({isScrolled}) {
             <li key={index} className="w-full">
               <Link
                 href={link.href}
-                onClick={() => setIsOpen(false)} // Link click hone par menu band hojaye
+                onClick={() => setIsOpen(false)}
                 className="block w-full text-[16px] font-semibold text-[#1b1a1a] py-3 px-4 rounded-xl hover:bg-[#6d1616]/5 active:bg-[#6d1616]/10 transition-colors duration-200"
               >
                 {link.name}
@@ -79,7 +75,6 @@ export default function MobileNavbar({isScrolled}) {
             </ul>
        
 
-        {/* Sidebar Footer (Optional: Khoobsurati ke liye) */}
         <div className="absolute bottom-8 left-8 right-8 border-t border-gray-100 pt-4 text-center">
           <p className="text-xs text-gray-400">© {new Date().getFullYear()} MONO STUDIO</p>
         </div>

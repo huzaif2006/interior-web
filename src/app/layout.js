@@ -1,4 +1,4 @@
-import { Geist, Playfair_Display, Poppins } from "next/font/google"; // Playfair import kiya
+import { Geist, Playfair_Display, Poppins } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";

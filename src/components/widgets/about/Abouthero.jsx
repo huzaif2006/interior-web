@@ -3,20 +3,16 @@
 import { motion } from "framer-motion"
 const Abouthero = () => {
     const sentence = "We don’t just design spaces, we shape experiences"
-  
-  // Pure sentence ko alag alag lafzon mein torr diya
   const words = sentence.split(" ")
 
-  // Parent Container: Jo har lafz ko baari baari chalaye ga
   const containerVariants = {
     hidden: { opacity: 0 },
     visible: {
       opacity: 1,
-      transition: { staggerChildren: 0.15 } // 🚀 Har lafzon ke beech ka gap
+      transition: { staggerChildren: 0.15 }
     }
   }
 
-  // Child: Jo bina hile (No X, No Y) sirf visible hoga
   const wordVariants = {
     hidden: { opacity: 0 },
     visible: { 
@@ -33,7 +29,6 @@ const Abouthero = () => {
         
         <div className="text-white relative z-20 flex flex-col justify-center items-center gap-6 text-center px-4">
           
-          {/* Main Heading: Normal smooth fade (No X, No Y) */}
           <motion.h1 
             initial={{ y : 50 , opacity: 0 }}
             animate={{y : 0,  opacity: 1 }}
@@ -42,8 +37,6 @@ const Abouthero = () => {
           >
             Our Story
           </motion.h1>
-          
-          {/* Paragraph: Streaming / Word-by-word effect */}
           <motion.p  
             variants={containerVariants}
             initial="hidden"
@@ -54,7 +47,7 @@ const Abouthero = () => {
               <motion.span
                 key={index}
                 variants={wordVariants}
-                className="inline-block" // Taake lafz smoothly apni jagah par render hon
+                className="inline-block"
               >
                 {word}
               </motion.span>

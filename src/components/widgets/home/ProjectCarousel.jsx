@@ -39,11 +39,9 @@ const projects = [
 export default function ProjectCarousel() {
   const scrollRef = useRef(null);
 
-  // Buttons ke liye direct CSS scroll logic (Bina kisi state calculation ke)
   const scroll = (direction) => {
     if (scrollRef.current) {
       const { scrollLeft, clientWidth } = scrollRef.current;
-      // Agar left dabayein to ek card jitna peeche jaye, warna aage jaye
       const scrollTo = direction === "left" 
         ? scrollLeft - (clientWidth / 2) 
         : scrollLeft + (clientWidth / 2);
@@ -56,14 +54,12 @@ export default function ProjectCarousel() {
     <section className="py-15  bg-slate-50 overflow-hidden w-full px-4 md:px-12">
       <div className="max-w-7xl mx-auto">
         
-        {/* Header Section */}
         <div className="sm:flex justify-between items-end  border-gray-300 mb-15">
           <div>
             <span className="font-poppins text-xs font-semibold tracking-widest text-neutral-400  uppercase">Our Portfolio</span>
             <h2 className="font-Poppins text-3xl md:text-5xl font-bold text-slate-900 mt-2">Featured Projects</h2>
           </div>
           
-          {/* Working Navigation Arrows */}
           <div className="hidden sm:flex gap-3">
             <button 
               onClick={() => scroll("left")}
@@ -80,18 +76,16 @@ export default function ProjectCarousel() {
           </div>
         </div>
 
-        {/* Carousel Slider Window (Fixed with Scroll Snap) */}
         <div 
           ref={scrollRef}
           className="flex gap-6 md:gap-8 overflow-x-auto scrollbar-none snap-x snap-mandatory scroll-smooth w-full pb-6"
-          style={{ scrollbarWidth: "none", msOverflowStyle: "none" }} // Scrollbar ko chupati hai
+          style={{ scrollbarWidth: "none", msOverflowStyle: "none" }}
         >
           {projects.map((project) => (
             <div 
               key={project.id} 
               className="w-[80vw] sm:w-[350px] md:w-[450px] shrink-0 snap-start group cursor-pointer"
             >
-              {/* Image Wrapper */}
               <div className="overflow-hidden rounded-2xl aspect-[4/3] bg-slate-200 relative">
                 <img 
                   src={project.image} 
@@ -101,7 +95,6 @@ export default function ProjectCarousel() {
                 <div className="absolute inset-0 bg-black/5 group-hover:bg-black/20 transition-colors duration-300" />
               </div>
 
-              {/* Project Details */}
               <div className="mt-4">
                 <h3 className="font-poppin text-xl font-semibold text-slate-900  transition-colors">
                   {project.title}

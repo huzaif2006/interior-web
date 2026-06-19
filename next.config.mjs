@@ -8,11 +8,17 @@ const nextConfig = {
       },
       {
         protocol: 'https',
-        hostname: 'plus.unsplash.com', // 🚀 FIX: Isko add karna zaroori tha
+        hostname: 'plus.unsplash.com', 
       },
       {
         protocol: 'https',
         hostname: 'i.pinimg.com',
+      },
+      {
+        protocol: 'https',
+        hostname: 'cdn.sanity.io',
+        port: '',
+        pathname: '/**',
       },
     ],
   },

@@ -1,9 +1,8 @@
 "use client";
 import { motion } from "framer-motion";
-import { BiCompass } from "react-icons/bi"; // Full Home Design ke liye compass type icon
-import { LuLayoutGrid, LuMonitorSmartphone } from "react-icons/lu"; // Space Planning aur Online Consultation ke liye
+import { BiCompass } from "react-icons/bi";
+import { LuLayoutGrid, LuMonitorSmartphone } from "react-icons/lu";
 
-// 1. Parent (Abba) Variant - Jo cards ko staggered entry dega
 const containerVariants = {
   hidden: { opacity: 0 },
   visible: {
@@ -14,7 +13,6 @@ const containerVariants = {
   },
 };
 
-// 2. Header (Title + Subtitle) Variant
 const headerVariants = {
   hidden: { opacity: 0, y: -20 },
   visible: {
@@ -24,7 +22,6 @@ const headerVariants = {
   }
 };
 
-// 3. Card Entry Variant
 const cardVariants = {
   hidden: { opacity: 0, y: 40 },
   visible: {
@@ -40,7 +37,7 @@ const Expertise = () => {
       id: 1,
       title: "Full Home Design",
       desc: "A comprehensive journey from initial architectural concepts to the final placement of art and accessories.",
-      icon: <BiCompass className="w-7 h-7 text-[#b8956c]" />, // Light brown tone icon
+      icon: <BiCompass className="w-7 h-7 text-[#b8956c]" />,
     },
     {
       id: 2,
@@ -57,10 +54,9 @@ const Expertise = () => {
   ];
 
   return (
-    <section className="w-full bg-[#516b14]/20 py-24 px-[8%] md:px-[10%] flex justify-center items-center select-none">
+    <section className="w-full bg-[#fcf3e2] py-24 px-[8%] md:px-[10%] flex justify-center items-center select-none">
       <div className="max-w-7xl w-full flex flex-col gap-y-12">
 
-        {/* ======== Header Section (Title + Subtitle) ======== */}
         <motion.div
           variants={headerVariants}
           initial="hidden"
@@ -76,8 +72,6 @@ const Expertise = () => {
           </h2>
         </motion.div>
 
-        {/* ======== Cards Grid Container (Parent) ======== */}
-        {/* Mobile par 1 column, Tablet par 2, aur Desktop par 3 columns */}
         <motion.div
           variants={containerVariants}
           initial="hidden"
@@ -87,7 +81,6 @@ const Expertise = () => {
         >
           {expertiseData.map((item) => (
 
-            /* Individual Card (Child) */
             <motion.div
               key={item.id}
               variants={cardVariants}
@@ -96,7 +89,7 @@ const Expertise = () => {
 
 
               }}
-              transition={{ duration: 0.3 }} // Hover par card smoothly upar uthega aur halki si shadow aayegi
+              transition={{ duration: 0.3 }}
               className="bg-white p-8 md:p-10 flex flex-col items-start gap-y-5 rounded-lg transition-shadow shadow-md duration-300  border border-neutral-100/50"
             >
               {/* Icon */}
