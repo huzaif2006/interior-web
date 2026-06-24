@@ -23,9 +23,9 @@ const Abouthero = () => {
   return (
     <section 
         className="h-screen relative flex justify-center items-center w-full bg-cover bg-center"
-        style={{ backgroundImage: "url('https://i.pinimg.com/1200x/95/95/4c/95954c3994f8f7e7098e99057ff6b8be.jpg')" }}
+        style={{ backgroundImage: "url('https://mir-s3-cdn-cf.behance.net/project_modules/fs_webp/319ffa243489075.6982ca6c4fd52.jpg')" }}
       >
-        <div className="absolute bg-black/30 inset-0"></div>
+        <div className="absolute bg-black/40 inset-0"></div>
         
         <div className="text-white relative z-20 flex flex-col justify-center items-center gap-6 text-center px-4">
           

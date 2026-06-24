@@ -9,7 +9,7 @@ export default function ProjectsPage() {
         <div className="max-w-7xl mx-auto">
         
         <div className=" max-w-3xl">
-          <h1 className="text-5xl md:text-6xl font-semibold tracking-tight font-poppins mb-6 text-[#1a1a1a]">
+          <h1 className="text-5xl md:text-6xl font-bold tracking-tight font-poppins mb-6 text-[#1a1a1a]">
             Our Work
           </h1>
           <p className="text-[#343333] text-sm md:text-base font-light tracking-wide leading-relaxed max-w-xl">

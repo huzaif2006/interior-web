@@ -74,7 +74,7 @@ const Navbar = () => {
         {/*======== navlinks right========== */}
         <ul className={`hidden md:flex gap-12 transition-colors duration-300 ${shouldBeWhite ? "text-neutral-800" : "text-white"}`}>
           <li>
-            <Link href="/services" className="text-[15px] font-medium hover:opacity-80">
+            <Link href="/services" className="text-[15px] font-medium ">
               SERVICES
             </Link>
           </li>

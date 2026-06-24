@@ -54,7 +54,7 @@ const Expertise = () => {
   ];
 
   return (
-    <section className="w-full bg-[#fcf3e2] py-24 px-[8%] md:px-[10%] flex justify-center items-center select-none">
+    <section className="w-full bg-[#fffbf1d2]/80 py-24 px-[8%] md:px-[10%] flex justify-center items-center select-none">
       <div className="max-w-7xl w-full flex flex-col gap-y-12">
 
         <motion.div

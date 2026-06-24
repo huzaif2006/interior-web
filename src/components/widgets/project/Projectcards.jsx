@@ -62,11 +62,32 @@ export default function ProjectCards() {
     return found ? found.title : 'Interior Design'
   }
 
+  // --- 1. SKELETON LOADING STATE FOR CARDS ---
   if (loading) {
     return (
-      <div className="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center py-20 text-gray-400 animate-pulse text-lg tracking-wide font-light">
-        Loading Projects...
-      </div>
+      <section className="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+        {/* Skeleton Filters */}
+        <div className="flex flex-wrap items-center justify-start gap-x-8 gap-y-4 border-b border-gray-200 pb-6 mb-12">
+          {[1, 2, 3, 4, 5, 6].map((i) => (
+            <div key={i} className="h-4 w-16 bg-neutral-200 rounded animate-pulse" />
+          ))}
+        </div>
+
+        {/* Skeleton Grid Layout matching 3-columns */}
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-14">
+          {[1, 2, 3, 4, 5, 6].map((i) => (
+            <div key={i} className="space-y-4">
+              {/* Media Card Area Skeleton */}
+              <div className="w-full aspect-[4/3] bg-neutral-200 rounded-sm animate-pulse" />
+              {/* Text Meta Lines Skeleton */}
+              <div className="space-y-2 text-left">
+                <div className="h-5 w-3/4 bg-neutral-200 rounded animate-pulse" />
+                <div className="h-3 w-1/4 bg-neutral-200 rounded animate-pulse" />
+              </div>
+            </div>
+          ))}
+        </div>
+      </section>
     )
   }
 
@@ -147,4 +168,4 @@ export default function ProjectCards() {
       )}
     </section>
   )
-} 
+}
