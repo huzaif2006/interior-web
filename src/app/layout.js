@@ -19,8 +19,46 @@ const poppin = Poppins({
 });
 
 export const metadata = {
-  title: "Mono studio",
-  description: "Luxury Interior Design Studio",
+  metadataBase: new URL(process.env.NODE_ENV === 'production' ? 'https://monostudio.space' : 'http://localhost:3000'),
+  title: {
+    default: "Mono Space Studio | Elite Interior Design & Architecture Studio",
+    template: "%s | Mono Space Studio",
+  },
+  description:
+    "Mono Space Studio Premium interior design & architecture studio in Pakistan. Specializing in luxury minimalist spaces, material harmony, and modern residential & commercial design.",
+  keywords: [
+    "Mono Space Studio",
+    "Mono Space",
+    "Interior Design Pakistan",
+    "Architecture Studio Islamabad", 
+    "Architecture Studio Karachi", 
+    "Architecture Studio United States", 
+    "Minimalist Interior Design",
+    "Luxury Architects Pakistan",
+    "Modern Home Interior",
+    "Mono Space Studio",
+  ],
+  authors: [{ name: "Mono Space Studio" }],
+  openGraph: {
+    title: "Mono Space Studio | Elite Interior Design & Architecture",
+    description: "Premium interior design & architecture studio specializing in luxury minimalist spaces, operating globally.",
+    siteName: "Mono Space Studio",
+    locale: "en_US",
+    type: "website",
+    
+    images: [
+      {
+        url: '/logo.webp', 
+        width: 1200,
+        height: 630,
+        alt: 'Mono Space Studio - Minimalist Interior Design',
+      },
+    ],
+  },
+  robots: {
+    index: true,
+    follow: true,
+  },
 };
 
 export default function RootLayout({ children }) {

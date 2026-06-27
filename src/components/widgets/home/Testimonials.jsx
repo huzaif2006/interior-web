@@ -61,7 +61,7 @@ export default function Testimonials() {
             {/* Background Image - Perfect for Interior Design Mood */}
             <img 
               src="https://mir-s3-cdn-cf.behance.net/project_modules/max_3840_webp/b0807a242539951.696f772b1f32a.jpg" 
-              alt="Featured Interior" 
+              alt="Minimalist interior showcase by Mono Space Studio" 
               className="absolute inset-0 w-full h-full object-cover opacity-60 transition-transform duration-700 group-hover:scale-103"
             />
             {/* Dark gradient for text readability */}
@@ -76,7 +76,7 @@ export default function Testimonials() {
               <div className="flex items-center gap-3 pt-2">
                 <img 
                   src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=150&auto=format&fit=crop" 
-                  alt="Ayesha Khan" 
+                  alt="Portrait of Ayesha Khan, client of Mono Space Studio" 
                   className="w-10 h-10 rounded-full object-cover border border-white/20"
                 />
                 <div>
@@ -118,7 +118,7 @@ export default function Testimonials() {
                 <div className="flex items-center gap-3 pt-4 border-t border-neutral-50">
                   <img 
                     src={item.avatar} 
-                    alt={item.author} 
+                    alt={`Portrait of ${item.author}, client of Mono Space Studio`} 
                     className="w-9 h-9 rounded-full object-cover"
                   />
                   <div className="text-left">

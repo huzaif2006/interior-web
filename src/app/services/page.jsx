@@ -3,6 +3,12 @@ import Faqs from "@/components/widgets/services/Faqs";
 import ServiceCard from "@/components/widgets/services/Servicecards";
 import ServiceHeader from "@/components/widgets/services/Serviceheader";
 
+export const metadata = {
+  title: "Luxury Architecture & Interior Design Services",
+  description: "From turnkey residential interiors to global architectural planning, discover our premium services tailored for modern minimalist luxury living.",
+  keywords: ["Mono Space Studio Services","Interior Design Services Pakistan", "Turnkey Architectural Solutions", "Residential Space Planning", "Commercial Design Consultants"],
+};
+
 
 
 export default function ServicesPage() {

@@ -58,7 +58,7 @@ export default function AboutSection() {
           <div className="relative w-full aspect-[3/4] bg-neutral-100 overflow-hidden group shadow-sm">
             <img 
               src="https://i.pinimg.com/webp85/1200x/06/41/06/064106631a0d8db9bed6bb2d710126b6.webp" 
-              alt="Mono Space Studio Interior Design"
+              alt="Minimalist interior composition by Mono Space Studio"
               className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-103"
             />
           </div>

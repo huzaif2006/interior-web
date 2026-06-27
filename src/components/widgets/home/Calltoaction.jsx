@@ -28,7 +28,7 @@ const CTASection = ({bgImage = "/bg.webp"}) => {
     <section className="relative w-full py-32 px-[5%] md:px-[10%] flex justify-center items-center select-none text-center overflow-hidden min-h-[500px]">
       <Image
         src={bgImage}
-        alt="Background Texture"
+        alt="Architectural interior mood by Mono Space Studio"
         fill
         priority
         className="object-cover object-center z-0"

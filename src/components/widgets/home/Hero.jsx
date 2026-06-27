@@ -23,9 +23,9 @@ export default function Hero() {
           transition={{ duration: 0.8, ease: "easeOut",  }}
           className="space-y-2 md:space-y-4"
         >
-          <span className="text-base sm:text-lg  uppercase md:text-xl font-normal tracking-widest text-white block  first-letter:uppercase">
+          <p className="text-base sm:text-lg uppercase md:text-xl font-normal tracking-widest text-white block first-letter:uppercase">
             Spaces that
-          </span>
+          </p>
           
           {/* Mobile par size bada (text-5xl) kar diya hai aur text bold hai */}
           <h1 className="text-6xl sm:text-6xl md:text-7xl lg:text-[85px] font-bold tracking-tight leading-[1.1] text-white m-0 uppercase">

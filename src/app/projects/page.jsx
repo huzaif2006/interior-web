@@ -1,6 +1,11 @@
-import { Suspense } from 'react'
 import ProjectCards from '@/components/widgets/project/Projectcards'
 import CTASection from '@/components/widgets/home/Calltoaction'
+
+export const metadata = {
+  title: "Featured Architecture & Interior Design Portfolio",
+  description: "Explore our curated collection of luxury residential and commercial design projects across Pakistan and globally. Witness minimalist design in motion.",
+  keywords: ["Mono Space studio Projects","Interior Design Portfolio", "Modern Architecture Projects", "Luxury Home Design Islamabad", "Minimalist Interior Showcases"],
+};
 
 export default function ProjectsPage() {
   return (

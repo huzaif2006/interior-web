@@ -50,7 +50,7 @@ const Navbar = () => {
           <Link href="/" className="text-3xl md:text-4xl font-bold shrink-0">
             <img 
               src="/logo1.webp" 
-              alt="Logo" 
+              alt="Mono Space Studio logo" 
               width={60} 
               className={`transition-all duration-300 ${shouldBeWhite ? "brightness-0" : ""} `} 
             />

@@ -2,6 +2,12 @@ import Link from "next/link";
 import Image from "next/image";
 import { FiArrowRight } from "react-icons/fi";
 
+export const metadata = {
+  title: "Design Insights, Trends & Architecture Blog",
+  description: "Read expert insights on minimalist interior design, material selection guides, and modern architectural trends in Pakistan and beyond.",
+  keywords: ["Mono Space Studio Blogs","Interior Design Blog", "Architecture Trends 2026", "Minimalist Home Tips", "Modern Decor Guides"],
+};
+
 const dummyBlogs = [
   {
     id: "featured-1",

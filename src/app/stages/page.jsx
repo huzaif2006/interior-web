@@ -2,6 +2,8 @@ import ProcessTimeline from "@/components/widgets/stages/ProcessTimeline";
 import ProcessStepCard from "@/components/widgets/stages/ProcessStepCard";
 import CTASection from "@/components/widgets/home/Calltoaction";
 
+
+
 export default function StagesOfWorkPage() {
   const processStages = [
     {

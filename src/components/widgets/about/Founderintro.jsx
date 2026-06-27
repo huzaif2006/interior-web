@@ -16,7 +16,7 @@ const FounderSection = () => {
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img 
             src="https://i.pinimg.com/1200x/5c/82/50/5c825033fb29517705aa59104d736780.jpg" 
-            alt="image" 
+            alt="Minimalist interior portrait by Mono Space Studio" 
             className="w-full h-full object-cover object-center filter grayscale hover:grayscale-0 active:grayscale-0 transition-all duration-700"
           />
         </motion.div>
