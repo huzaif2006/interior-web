@@ -9,7 +9,7 @@ export default function ContactFormSection() {
   // 1. Apne Social Media Links Yahan Dalein
   const socialLinks = {
     INSTAGRAM: "https://www.instagram.com/mono.space.studio?utm_source=qr&igsh=MXM4MDk0bGN2d3I3MQ%3D%3D",
-    FACEBOOK: "https://facebook.com/yourpage",
+    FACEBOOK: "https://www.facebook.com/monospacestudiooffical",
     LINKEDIN: "https://www.linkedin.com/company/mono-space-studio/",
     WHATSAPP: "https://wa.me/message/63WQHUOLU6UUO1", 
   };

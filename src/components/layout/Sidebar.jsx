@@ -42,7 +42,7 @@ export default function MobileNavbar({isScrolled}) {
         
         {/* Close Button */}
         <div className="flex justify-between items-center mb-10">
-          <span className="text-black font-bold text-xl tracking-wider">MONO STUDIO</span>
+          <span className="text-black font-bold text-xl tracking-wider uppercase">MONO SPACE STUDIO</span>
           <button 
             onClick={() => setIsOpen(false)} 
             className="text-3xl text-black hover:rotate-90 transition-transform duration-200 cursor-pointer"
@@ -68,7 +68,7 @@ export default function MobileNavbar({isScrolled}) {
 
        
             <ul className='flex gap-6 p-[16px] mt-5'>
-                <li><a className='text-3xl text-blue-500' target='_blank' href="http://facebook.com/Kulsoomdesignstudio?rdid=YRirIjUhtPKetlUV&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1BWAThJBzd%2F#"><FaFacebook /></a></li>
+                <li><a className='text-3xl text-blue-500' target='_blank' href="https://www.facebook.com/monospacestudiooffical"><FaFacebook /></a></li>
                 <li><a className='text-3xl text-pink-600' target='_blank' href="https://www.instagram.com/mono.space.studio?utm_source=qr&igsh=MXM4MDk0bGN2d3I3MQ%3D%3D"><FaInstagram /></a></li>
                 <li><a className='text-3xl text-blue-600' target='_blank' href="https://www.linkedin.com/company/mono-space-studio/about/"><FaLinkedin /></a></li>
                 <li><a className='text-3xl text-green-600' target='_blank' href="https://wa.me/message/63WQHUOLU6UUO1"><FaWhatsapp /></a></li>

@@ -54,7 +54,7 @@ const Footer = () => {
               <li>
                 {/* Facebook par target="_blank" aur rel add kar diya hai */}
                 <a
-                  href="https://www.facebook.com/Kulsoomdesignstudio"
+                  href="https://www.facebook.com/monospacestudiooffical"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="hover:text-white text-xl transition-colors duration-300 block"
