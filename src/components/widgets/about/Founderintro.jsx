@@ -15,8 +15,8 @@ const FounderSection = () => {
         >
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img 
-            src="https://images.unsplash.com/photo-1560250097-0b93528c311a?q=80&w=1200" 
-            alt="Eleanor Vance - Principal Designer & Founder" 
+            src="https://i.pinimg.com/1200x/5c/82/50/5c825033fb29517705aa59104d736780.jpg" 
+            alt="image" 
             className="w-full h-full object-cover object-center filter grayscale hover:grayscale-0 active:grayscale-0 transition-all duration-700"
           />
         </motion.div>
@@ -37,10 +37,7 @@ const FounderSection = () => {
           <p className="text-neutral-600 text-sm sm:text-base leading-relaxed tracking-wide mb-10 border-b border-neutral-200 pb-10">
             Our journey began with a single vision: to bridge the gap between cold modernism and traditional comfort. Every project we undertake is a dialogue between the client's lived experience and our pursuit of timeless spatial harmony. We don't just design rooms; we etch environments that foster calm and clarity.
           </p>
-          <div className="mt-2">
-            <h4 className="font-serif italic text-xl text-neutral-800 tracking-widest">Eleanor Vance</h4>
-            <p className="text-xs uppercase text-neutral-400 tracking-[0.2em] mt-1">Principal Designer & Founder</p>
-          </div>
+          
 
         </motion.div>
 

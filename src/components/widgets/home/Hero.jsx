@@ -28,7 +28,7 @@ export default function Hero() {
           </span>
           
           {/* Mobile par size bada (text-5xl) kar diya hai aur text bold hai */}
-          <h1 className="text-7xl sm:text-6xl md:text-7xl lg:text-[85px] font-bold tracking-tight leading-[1.1] text-white m-0 uppercase">
+          <h1 className="text-6xl sm:text-6xl md:text-7xl lg:text-[85px] font-bold tracking-tight leading-[1.1] text-white m-0 uppercase">
             Inspire <br className="hidden sm:inline" /> Everyday <br /> Living
           </h1>
         </motion.div>
