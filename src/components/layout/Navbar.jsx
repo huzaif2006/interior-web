@@ -40,57 +40,59 @@ const Navbar = () => {
       }}
       transition={{ duration: 0.4, ease: "easeInOut" }}
     >
-      <nav className="w-full flex justify-between items-center px-[5%] py-4 ">
+      {/* justify-between humne barqarar rakha hai taake mobile menu right side par hi rahe */}
+      <nav className="w-full flex justify-between items-center px-[5%] py-4 font-poppins">
         
-        {/* ======== navlinks left ===== */}
-        <ul className={`hidden md:flex gap-11 transition-colors duration-300 ${shouldBeWhite ? "text-neutral-800" : "text-white"}`}>
-          <li>
-            <Link href="/about" className="text-[15px] font-medium ">
-              ABOUT US
-            </Link>
-          </li>
-          <li>
-            <Link href="/projects" className="text-[15px] font-medium ">
-              PROJECTS
-            </Link>
-          </li>
-          <li>
-            <Link href="/stages" className="text-[15px] font-medium ">
-              STAGES OF WORK
-            </Link>
-          </li>
-        </ul>
+        {/* Left Container: Logo and Links together */}
+        <div className="flex items-center gap-16">
+          
+          {/*========== Logo (Left Side) ======= */}
+          <Link href="/" className="text-3xl md:text-4xl font-bold shrink-0">
+            <img 
+              src="/logo1.webp" 
+              alt="Logo" 
+              width={60} 
+              className={`transition-all duration-300 ${shouldBeWhite ? "brightness-0" : ""} `} 
+            />
+          </Link>
 
-        {/*========== logo======= */}
-        <Link href="/" className=" text-3xl md:text-4xl font-bold">
-          <img 
-            src="/logo1.webp" 
-            alt="Logo" 
-            width={60} 
-            className={`transition-all duration-300  ${shouldBeWhite ? "brightness-0" : ""} `} 
-          />
-        </Link>
+          {/* ======== All Navlinks merged with perfect uniform gap ===== */}
+          <ul className={`hidden lg:flex items-center gap-11 transition-colors duration-300 ${shouldBeWhite ? "text-neutral-800" : "text-white"}`}>
+            <li>
+              <Link href="/about" className="text-[15px] font-medium tracking-wide">
+                ABOUT US
+              </Link>
+            </li>
+            <li>
+              <Link href="/projects" className="text-[15px] font-medium tracking-wide">
+                PROJECTS
+              </Link>
+            </li>
+            <li>
+              <Link href="/stages" className="text-[15px] font-medium tracking-wide">
+                STAGES OF WORK
+              </Link>
+            </li>
+            <li>
+              <Link href="/services" className="text-[15px] font-medium tracking-wide">
+                SERVICES
+              </Link>
+            </li>
+            <li>
+              <Link href="/blog" className="text-[15px] font-medium tracking-wide">
+                BLOG
+              </Link>
+            </li>
+            <li>
+              <Link href="/contact" className="text-[15px] font-medium tracking-wide">
+                CONTACT US
+              </Link>
+            </li>
+          </ul>
 
-        {/*======== navlinks right========== */}
-        <ul className={`hidden md:flex gap-12 transition-colors duration-300 ${shouldBeWhite ? "text-neutral-800" : "text-white"}`}>
-          <li>
-            <Link href="/services" className="text-[15px] font-medium ">
-              SERVICES
-            </Link>
-          </li>
-          <li>
-            <Link href="/blog" className="text-[15px] font-medium ">
-              BLOG
-            </Link>
-          </li>
-          <li>
-            <Link href="/contact" className="text-[15px] font-medium ">
-              CONTACT US
-            </Link>
-          </li>
-        </ul>
+        </div>
 
-        {/* mobile navigation */}
+        {/* Mobile Navigation Trigger (Stays on the right side automatically) */}
         <MobileNavbar isScrolled={shouldBeWhite} />
       </nav>
     </motion.header>

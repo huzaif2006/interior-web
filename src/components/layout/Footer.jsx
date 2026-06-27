@@ -16,8 +16,8 @@ const Footer = () => {
 
           {/* Left Side: Brand Logo & Description (Takes 6 columns) */}
           <div className="md:col-span-6 flex flex-col items-start gap-y-4 text-left">
-            <h2 className="text-3xl font-serif tracking-wide text-white uppercase">
-              monostudio
+            <h2 className="text-3xl font-poppins font-bold tracking-wide text-white uppercase">
+              mono space studio
             </h2>
             <p className="text-sm text-neutral-500 leading-relaxed max-w-sm font-medium font-poppin">
               A multi-disciplinary interior design studio focusing on residential projects that prioritize minimalism, texture, and light.

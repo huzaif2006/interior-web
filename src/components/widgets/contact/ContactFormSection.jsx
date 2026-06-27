@@ -21,7 +21,7 @@ export default function ContactFormSection() {
     const formData = new FormData(e.target);
 
     try {
-      // 2. Formspree ka link ".env.local" se aayega, ya phir nichay direct "YOUR_FORMSPREE_ID" ki jagah daal dein
+      // 2. Formspree ka link ".env.local" se aayega,
       const formspreeId = process.env.NEXT_PUBLIC_FORMSPREE_ID ;
       
       const response = await fetch(`https://formspree.io/f/${formspreeId}`, {

@@ -21,7 +21,7 @@ export default function MobileNavbar({isScrolled}) {
   ];
 
   return (
-    <div className="md:hidden">
+    <div className="lg:hidden">
       <button 
         onClick={() => setIsOpen(true)} 
         className={`text-2xl  p-3   z-40  rounded-full shadow-lg cursor-pointer ${isScrolled ? "bg-black/90 text-white": "bg-white text-black"}`}

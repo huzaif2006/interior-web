@@ -1,50 +1,39 @@
 "use client";
 import { motion } from "framer-motion";
-import FluidDiagonalButton from "../../shared/Button";
-import Link from "next/link";
 
-const containerVariants = {
-  hidden: { opacity: 0 },
-  visible: {
-    opacity: 1,
-    transition: {
-      staggerChildren: 0.3,
-    },
-  },
-};
-
-const itemVariants = {
-  hidden: { opacity: 0, y: 50 },
-  visible: { 
-    opacity: 1, 
-    y: 0, 
-    transition: { duration: 0.8, ease: "easeOut" }
-  },
-};
-
-const Hero = () => {
+export default function Hero() {
   return (
-    <section className='bg-gray-600 h-screen w-full bg-[url("https://i.pinimg.com/1200x/a2/bf/57/a2bf5721623c91442df5b0404cb20ceb.jpg")] bg-cover bg-center bg-no-repeat relative flex justify-center items-center'>
-      <div className="absolute bg-black/25 inset-0"></div>
-      <motion.div 
-        variants={containerVariants}
-        initial="hidden"
-        animate="visible"
-        className="px-[3%] md:px-[6%] relative z-10 text-white flex flex-col items-center gap-y-6 max-w-5xl"
+    <section className="relative w-full h-screen min-h-[600px] flex flex-col justify-center items-center md:items-start px-6 sm:px-[5%] py-12 text-white font-poppins overflow-hidden">
+      
+      {/* Background Image Container */}
+      <div 
+        className="absolute inset-0 z-0 bg-cover bg-center bg-no-repeat"
+        style={{ 
+          backgroundImage: "url('https://mir-s3-cdn-cf.behance.net/project_modules/2800_webp/eb4f8e247573171.69de386354bea.jpg')" 
+        }}
       >
-        <motion.h1
-          variants={itemVariants}
-          className="text-5xl sm:text-6xl md:text-7xl text-white font-poppins  font-bold  capitalize  text-center leading-tight"
+        <div className="absolute inset-0 bg-black/40 md:bg-black/35" />
+      </div>
+
+      {/* Main Hero Content (Centered on Mobile, Left-aligned on Desktop) */}
+      <div className="relative z-10 max-w-5xl text-center md:text-left w-full">
+        <motion.div
+          initial={{ opacity: 0, y: 30 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.8, ease: "easeOut",  }}
+          className="space-y-2 md:space-y-4"
         >
-          Crafting Vision with Precision Building.
-        </motion.h1>
-        <motion.div variants={itemVariants} className="flex gap-6 ">
-          <Link href="/projects"><FluidDiagonalButton text="See projects"/></Link>
-          <Link href="/contact"><FluidDiagonalButton text="Contact us"/></Link>
+          <span className="text-base sm:text-lg  uppercase md:text-xl font-normal tracking-widest text-white block  first-letter:uppercase">
+            Spaces that
+          </span>
+          
+          {/* Mobile par size bada (text-5xl) kar diya hai aur text bold hai */}
+          <h1 className="text-7xl sm:text-6xl md:text-7xl lg:text-[85px] font-bold tracking-tight leading-[1.1] text-white m-0 uppercase">
+            Inspire <br className="hidden sm:inline" /> Everyday <br /> Living
+          </h1>
         </motion.div>
-      </motion.div>
+      </div>
+
     </section>
   );
-};
-
-export default Hero;
+}
