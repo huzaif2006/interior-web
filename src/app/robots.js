@@ -4,6 +4,6 @@ export default function robots() {
       userAgent: '*',
       allow: '/',
     },
-    sitemap: 'monostudio.space', 
+    sitemap: 'https://www.monostudio.space/sitemap.xml', 
   }
 }

@@ -1,7 +1,8 @@
 export default function sitemap() {
-  const baseUrl = 'monostudio.space'; 
+
+  const baseUrl = 'https://www.monostudio.space'; 
   
-  const routes = ['', '/about', '/projects', "/stages", '/services', '/blog', '/contact'].map(
+  const routes = ['', '/about', '/projects', '/stages', '/services', '/blog', '/contact'].map(
     (route) => ({
       url: `${baseUrl}${route}`,
       lastModified: new Date().toISOString().split('T')[0],
