@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { FaFacebook } from "react-icons/fa";
 import { FaInstagram } from "react-icons/fa";
 import { FaLinkedin } from "react-icons/fa";
@@ -31,16 +32,16 @@ const Footer = () => {
             </span>
             <ul className="flex flex-col gap-y-3 text-[13px] font-medium tracking-wider text-neutral-300">
               <li>
-                <a href="/projects" className="hover:text-white transition-colors duration-300 block">PROJECTS</a>
+                <Link href="/projects" className="hover:text-white transition-colors duration-300 block">PROJECTS</Link>
               </li>
               <li>
-                <a href="/stages" className="hover:text-white transition-colors duration-300 block">PROCESS</a>
+                <Link href="/stages" className="hover:text-white transition-colors duration-300 block">PROCESS</Link>
               </li>
               <li>
-                <a href="/about" className="hover:text-white transition-colors duration-300 block">ABOUT</a>
+                <Link href="/about" className="hover:text-white transition-colors duration-300 block">ABOUT</Link>
               </li>
               <li>
-                <a href="/services" className="hover:text-white transition-colors duration-300 block">SERVICES</a>
+                <Link href="/services" className="hover:text-white transition-colors duration-300 block">SERVICES</Link>
               </li>
             </ul>
           </div>
