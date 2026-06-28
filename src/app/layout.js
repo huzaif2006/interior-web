@@ -59,6 +59,11 @@ export const metadata = {
     index: true,
     follow: true,
   },
+
+  verification: {
+    google: "4KYFr-eWTyIO4s_HdkkY7Zjad92UZ2SEUwiynkL0N24", 
+  },
+
 };
 
 export default function RootLayout({ children }) {
