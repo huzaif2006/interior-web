@@ -136,7 +136,7 @@ export default function ContactFormSection() {
                   type="text" 
                   name="name" 
                   required 
-                  className="w-full bg-transparent border-b border-neutral-300/80 focus:border-neutral-900 focus:outline-none text-xs sm:text-[16px] py-2 font-normal text-neutral-800 transition-colors font-poppins"
+                  className="w-full bg-transparent border-b border-neutral-300/80 focus:border-neutral-900 focus:outline-none text-sm sm:text-[16px] py-2 font-normal text-neutral-800 transition-colors font-poppins"
                 />
               </motion.div>
 
@@ -146,7 +146,7 @@ export default function ContactFormSection() {
                   type="email" 
                   name="email" 
                   required 
-                  className="w-full bg-transparent border-b border-neutral-300/80 focus:border-neutral-900 focus:outline-none text-xs sm:text-[16px] py-2 font-normal text-neutral-800 transition-colors font-poppins"
+                  className="w-full bg-transparent border-b border-neutral-300/80 focus:border-neutral-900 focus:outline-none text-sm sm:text-[16px] py-2 font-normal text-neutral-800 transition-colors font-poppins"
                 />
               </motion.div>
             </div>
@@ -158,7 +158,7 @@ export default function ContactFormSection() {
                 type="text" 
                 name="project_type" 
                 placeholder="e.g. Full Renovation, Styling Advisory"
-                className="w-full bg-transparent border-b border-neutral-300/80 focus:border-neutral-900 focus:outline-none text-xs sm:text-[16px] py-2 font-normal text-neutral-800 placeholder-neutral-300 transition-colors font-poppins"
+                className="w-full bg-transparent border-b border-neutral-300/80 focus:border-neutral-900 focus:outline-none text-sm sm:text-[16px] py-2 font-normal text-neutral-800 placeholder-neutral-300 transition-colors font-poppins"
               />
             </motion.div>
 
@@ -169,7 +169,7 @@ export default function ContactFormSection() {
                 name="message" 
                 rows="4" 
                 required 
-                className="w-full bg-transparent border-b border-neutral-300/80 focus:border-neutral-900 focus:outline-none text-xs sm:text-[16px] py-2 font-normal text-neutral-800 resize-none transition-colors font-poppins"
+                className="w-full bg-transparent border-b border-neutral-300/80 focus:border-neutral-900 focus:outline-none text-sm sm:text-[16px] py-2 font-normal text-neutral-800 resize-none transition-colors font-poppins"
               ></textarea>
             </motion.div>
 
